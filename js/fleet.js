@@ -145,7 +145,7 @@ function renderCarCards(cars) {
     return `
       <article class="car-card" data-id="${car.id}">
         <div class="car-image-box">
-          <img src="${car.image}" alt="${car.brand} ${car.model}" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=600&q=80'">
+          <img src="${car.image}" alt="${car.brand} ${car.model}" loading="lazy" onerror="this.src='images/reno1.jpeg'">
           <div class="car-badge-top">
             <span class="badge badge-accent">${car.badge}</span>
           </div>
